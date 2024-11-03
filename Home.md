@@ -5,5 +5,5 @@ Components
 2. RBAC-Admin Panel
 3. Collaborative PSBTs Signer(Over a Hostile Network or a Trusted Network)
 4. Headless Vault APIs (Military Grade)
-   - Encrypted Metadata which is Auditable (Immutable)
+5. Metadata Storage: Encrypted + Auditable (Immutable) + Backup File
 

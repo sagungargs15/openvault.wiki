@@ -1,6 +1,6 @@
 Welcome to the openvault wiki!
 
-Components
+High Level Components
 1. Workflow
 2. RBAC-Admin Panel
 3. Collaborative PSBTs Signer(Over a Hostile Network or a Trusted Network)

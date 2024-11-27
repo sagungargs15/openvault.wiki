@@ -9,6 +9,8 @@ High Level Components
      * Rust based **Workflow Engines** 
          > Open-source Business Rules Engine - https://github.com/gorules/zen
          > `acts` is a fast, tiny, extensiable workflow engine - https://github.com/yaojianpin/acts
+         > Implements novel, standalone tools/utilities - https://github.com/microsoft/openvmm/tree/main/xtask
+         > Floowey based local pipelines - orchestrates invoking a sequence of tools/utilities, without doing any non-trivial data processing itself - https://github.com/microsoft/openvmm/tree/main/flowey
      * Rust based **RBAC** 
          > RBAC APIs for SAAS based services in Rust - https://github.com/bhatti/saas_rbac
          > http server with RBAC permissions(axum/rbatis orm/vuejs) - https://github.com/rbatis/abs_admin

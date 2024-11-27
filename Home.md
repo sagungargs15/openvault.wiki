@@ -2,6 +2,13 @@ Welcome to the openvault wiki!
 
 High Level Components
 1. Workflow/Policy Engine [Maker & Checker Process]
+     * Rust based **Policy Engines**
+         > https://github.com/awslabs/aws-sdk-rust
+         > AWS IAM inspired policy engine in Rust - https://github.com/aajtodd/riam
+         > https://github.com/GopherJ/json-rules-engine-rs
+     * Rust based **Workflow Engines** 
+         > Open-source Business Rules Engine - https://github.com/gorules/zen
+         > `acts` is a fast, tiny, extensiable workflow engine - https://github.com/yaojianpin/acts
 2. RBAC-Admin Panel
 3. Collaborative PSBTs Signer(Over a Hostile Network or a Trusted Network)
 4. Headless Vault APIs (Military Grade)

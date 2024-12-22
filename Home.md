@@ -1,6 +1,16 @@
 Welcome to the openvault wiki!
 
 High Level Components
+1. Workflow/Policy Engine
+2. Tagging System
+3. Accounting System
+4. Multi-player Live collaboration Engine
+5. Bitcoin Node
+6. Custody Setup
+7. RBAC-Admin Panel
+8. Metadata Storage: DB (Auditable)
+
+Details of High Level Components
 1. Workflow/Policy Engine [Maker & Checker Process]
      * Rust based **Policy Engines**
          1. https://github.com/awslabs/aws-sdk-rust
